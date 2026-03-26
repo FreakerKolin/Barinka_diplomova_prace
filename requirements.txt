@@ -1,0 +1,17 @@
+# ==============================================================================
+# Blackstar Neural Amp Emulation – Python dependencies
+# ==============================================================================
+#
+# PyTorch: nainstaluj verzi pro svůj hardware z https://pytorch.org/get-started
+#   GPU (CUDA 12.1): pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+#   GPU (CUDA 11.8): pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu118
+#   CPU only:        pip install torch torchaudio
+#
+# Ostatní závislosti:
+auraloss==0.4.0
+numpy>=1.24
+tqdm>=4.65
+matplotlib>=3.7
+scipy>=1.10
+soundfile>=0.12
+sounddevice>=0.4

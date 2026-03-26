@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Model weights (velké binární soubory)
+model_weights/
+model_weights_paper_pass/
+*.pth
+*.pt
+*.ckpt
+
+# Dataset (audio soubory – příliš velké pro GitHub)
+DATASET/
+DATASET_BLACKSTAR/
+
+# Výstupy
+output/
+results/
+test_signals/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
